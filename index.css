@@ -1,0 +1,270 @@
+@charset'UTF-8';
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+main {
+    position: relative;
+    width: 90%;
+    height: 700px;
+    background-color: #c7dced;
+    margin: auto;
+
+}
+
+/* MAIN ACIMA*/
+
+#cabecalho {
+    position: relative;
+    width: 100%;
+    height: 50px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* PRIMEIRO MENU*/
+
+#menu a {
+    padding: 15px;
+    color: rgb(52, 52, 52);
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+#menu ul {
+    list-style-type: none;
+    display: flex;
+    width: 35%;
+    height: auto;
+    border: none;
+}
+
+#menuDireito ul {
+    position: relative;
+    display: flex;
+    width: 35%;
+    height: auto;
+    list-style-type: none;
+    justify-content: space-between;
+}
+
+#menuDireito button {
+    height: 40px;
+    width: 150px;
+    margin: 0px 10px 0px 10px;
+    border-radius: 0%;
+}
+
+/* BOTOES DO MENU DIREITO*/
+
+#botao1 {
+    background-color: #c2def4;
+}
+
+#botao1 a {
+    color: rgb(52, 52, 52);
+    text-decoration: none;
+}
+
+#botao2,
+#botao3,
+#botao4 {
+    background-color: darkcyan;
+    border: darkcyan;
+}
+
+#botao2 a {
+    color: whitesmoke;
+    text-decoration: none;
+}
+
+/*header acima*/
+
+#meio {
+    position: relative;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-top: 130px;
+    width: 100%;
+    height: 500px;
+}
+
+/*apenas o meio*/
+
+
+#tituloMeio {
+    height: 190px;
+    color: #000;
+    font-size: 45px;
+    width: 400px;
+}
+
+#ladoEsquerdo {
+    position: relative;
+    width: 50%;
+    height: 400px;
+    padding: 60px;
+}
+
+#ladoEsquerdo p {
+    font-family: verdana;
+    font-size: 16.9px;
+    color: #000;
+    height: 100px;
+}
+
+#botao3 {
+    width: 120px;
+    height: 40px;
+}
+
+#botao3 a {
+    color: whitesmoke;
+    text-decoration: none;
+
+}
+
+/*LADO ESQUERDO TODO ACIMA*/
+
+#ladoDireito {
+    position: relative;
+    width: 50%;
+    height: 400px;
+}
+
+.banner1 {
+    position: relative;
+    width: 85%;
+    height: 280px;
+    background-color: #f7d3ca;
+    border-radius: 10px;
+    border: 1px solid;
+    padding: 10px;
+}
+
+#topo {
+    position: relative;
+    width: 100%;
+    height: auto;
+}
+
+.direita {
+    float: right;
+}
+
+.banner1 h2 {
+    text-align: center;
+    color: #e14f39;
+    width: 100%;
+    height: auto;
+    font-weight: bold;
+    font-family: arial;
+    padding: 20px 0px 20px 0px;
+}
+
+/* BANNER 1 ACIMA */
+
+.banner2 {
+    position: absolute;
+    width: 40%;
+    height: 200px;
+    background-color: white;
+    border: 1px solid;
+    border-radius: 5px;
+    top: 150px;
+    left: 260px;
+    box-shadow: 5px 5px 0px #000;
+    padding-top: 2px;
+}
+
+.banner2 h3 {
+    background-color: whitesmoke;
+    border-bottom: 1px solid;
+    width: 96%;
+    padding: 2%;
+    height: 19px;
+    font-size: 17px;
+}
+
+#checkout {
+    position: relative;
+    width: 70%;
+    height: auto;
+    padding: 5px 0px 5px 0px;
+    background-color: darkcyan;
+    color: #fff;
+    text-align: center;
+    font-size: 12px;
+    margin: auto;
+    top: 10px;
+}
+
+/* BANNER 2 ACIMA */
+
+/* ----------------------------MODAL-------------------------------- */
+
+.janelaEscura {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(70, 50, 50, 70%);
+    z-index: 10;
+    visibility: hidden; /* oculta o elemento */
+}
+
+form {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #fff;
+    text-align: center;
+    width: 450px;
+    height: 450px;
+    padding: 10px;
+    border: 5px solid darkcyan;
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 7px;
+   /*  visibility: hidden; */
+}
+
+form h2 {
+    text-align: center;
+    color: darkcyan;
+}
+
+input,
+select {
+    border: 2px solid darkcyan;
+    padding: 3px;
+}
+
+.enviar {
+    width: 80px;
+    padding: 10px;
+    margin: 50px;
+}
+
+.fechar {
+    width: 30px;
+    height: 30px;
+    background-color: darkcyan;
+    font-size: 25px;
+    text-align: center;
+    float: right;
+    cursor: pointer;
+    border: 2px solid ;
+    color: #fff;
+}
